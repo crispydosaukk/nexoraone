@@ -124,7 +124,7 @@ export default function FeaturesSection() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4 auto-rows-auto">
           {/* Row 1 */}
           {/* col-1–2: ExecutiveDashboard (wide) */}
-          <div className="feature-bento-card opacity-100 dark-card p-7 md:col-span-2 flex flex-col gap-5 min-h-[260px]">
+          <div className="feature-bento-card opacity-100 hover-lift card-glow cursor-pointer dark-card p-7 md:col-span-2 flex flex-col gap-5 min-h-[260px]">
             <div className="flex items-start justify-between">
               <div className="flex items-center gap-3">
                 <div className="w-12 h-12 rounded-xl flex items-center justify-center"
@@ -132,7 +132,7 @@ export default function FeaturesSection() {
                   <Icon name="PresentationChartLineIcon" size={24} className="text-accent" />
                 </div>
                 <div>
-                  <span className="text-xs font-bold uppercase tracking-widest text-accent/70">Command Center</span>
+                  <span className="text-sm font-bold uppercase tracking-widest text-accent">Command Center</span>
                   <h3 className="text-xl font-bold text-white">Executive Dashboard</h3>
                 </div>
               </div>
@@ -151,13 +151,13 @@ export default function FeaturesSection() {
           </div>
 
           {/* col-3: MultiSite */}
-          <div className="feature-bento-card opacity-100 dark-card p-7 flex flex-col gap-4 min-h-[260px]">
+          <div className="feature-bento-card opacity-100 hover-lift card-glow cursor-pointer dark-card p-7 flex flex-col gap-4 min-h-[260px]">
             <div className="w-12 h-12 rounded-xl flex items-center justify-center"
               style={{ background: 'rgba(26,58,92,0.6)', border: '1px solid rgba(255,255,255,0.1)' }}>
               <Icon name="BuildingOffice2Icon" size={24} className="text-white" />
             </div>
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-accent/70">Multi-Site</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-accent">Multi-Site</span>
               <h3 className="text-xl font-bold text-white mt-0.5">Multi-Site Management</h3>
             </div>
             <p className="text-white/55 text-sm leading-relaxed flex-1">
@@ -175,13 +175,13 @@ export default function FeaturesSection() {
 
           {/* Row 2 */}
           {/* col-1: ComplianceTracker */}
-          <div className="feature-bento-card opacity-100 dark-card p-7 flex flex-col gap-4 min-h-[240px]">
+          <div className="feature-bento-card opacity-100 hover-lift card-glow cursor-pointer dark-card p-7 flex flex-col gap-4 min-h-[240px]">
             <div className="w-12 h-12 rounded-xl flex items-center justify-center"
               style={{ background: 'rgba(26,58,92,0.6)', border: '1px solid rgba(255,255,255,0.1)' }}>
               <Icon name="ClipboardDocumentCheckIcon" size={24} className="text-white" />
             </div>
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-accent/70">Compliance</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-accent">Compliance</span>
               <h3 className="text-xl font-bold text-white mt-0.5">Compliance Tracker</h3>
             </div>
             <p className="text-white/55 text-sm leading-relaxed flex-1">
@@ -198,13 +198,13 @@ export default function FeaturesSection() {
           </div>
 
           {/* col-2: DocumentMgmt */}
-          <div className="feature-bento-card opacity-100 dark-card p-7 flex flex-col gap-4 min-h-[240px]">
+          <div className="feature-bento-card opacity-100 hover-lift card-glow cursor-pointer dark-card p-7 flex flex-col gap-4 min-h-[240px]">
             <div className="w-12 h-12 rounded-xl flex items-center justify-center"
               style={{ background: 'rgba(26,58,92,0.6)', border: '1px solid rgba(255,255,255,0.1)' }}>
               <Icon name="FolderOpenIcon" size={24} className="text-white" />
             </div>
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-accent/70">Documents</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-accent">Documents</span>
               <h3 className="text-xl font-bold text-white mt-0.5">Document Control</h3>
             </div>
             <p className="text-white/55 text-sm leading-relaxed flex-1">
@@ -221,13 +221,13 @@ export default function FeaturesSection() {
           </div>
 
           {/* col-3: TaskWorkflow */}
-          <div className="feature-bento-card opacity-100 dark-card p-7 flex flex-col gap-4 min-h-[240px]">
+          <div className="feature-bento-card opacity-100 hover-lift card-glow cursor-pointer dark-card p-7 flex flex-col gap-4 min-h-[240px]">
             <div className="w-12 h-12 rounded-xl flex items-center justify-center"
               style={{ background: 'rgba(26,58,92,0.6)', border: '1px solid rgba(255,255,255,0.1)' }}>
               <Icon name="CheckCircleIcon" size={24} className="text-white" />
             </div>
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-accent/70">Tasks</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-accent">Tasks</span>
               <h3 className="text-xl font-bold text-white mt-0.5">Task & Workflow</h3>
             </div>
             <p className="text-white/55 text-sm leading-relaxed flex-1">
@@ -245,7 +245,7 @@ export default function FeaturesSection() {
 
           {/* Row 3 */}
           {/* col-1–2: RealTimeAlerts (wide) */}
-          <div className="feature-bento-card opacity-100 md:col-span-2 p-7 flex flex-col gap-5 min-h-[240px] rounded-xl overflow-hidden relative"
+          <div className="feature-bento-card opacity-100 hover-lift card-glow cursor-pointer md:col-span-2 p-7 flex flex-col gap-5 min-h-[240px] rounded-xl overflow-hidden relative"
             style={{ background: 'linear-gradient(135deg, rgba(26,58,92,0.9) 0%, rgba(15,32,64,0.95) 100%)', border: '1px solid rgba(200,150,90,0.2)' }}>
             <div className="absolute top-0 right-0 w-48 h-48 blob-primary opacity-40" />
             <div className="flex items-start gap-4 relative z-10">
@@ -254,7 +254,7 @@ export default function FeaturesSection() {
                 <Icon name="BellAlertIcon" size={24} className="text-accent" />
               </div>
               <div>
-                <span className="text-xs font-bold uppercase tracking-widest text-accent/70">Intelligence</span>
+                <span className="text-sm font-bold uppercase tracking-widest text-accent">Intelligence</span>
                 <h3 className="text-xl font-bold text-white mt-0.5">Real-Time Alerts</h3>
               </div>
             </div>
@@ -272,13 +272,13 @@ export default function FeaturesSection() {
           </div>
 
           {/* col-3: ExecutiveReporting */}
-          <div className="feature-bento-card opacity-100 dark-card p-7 flex flex-col gap-4 min-h-[240px]">
+          <div className="feature-bento-card opacity-100 hover-lift card-glow cursor-pointer dark-card p-7 flex flex-col gap-4 min-h-[240px]">
             <div className="w-12 h-12 rounded-xl flex items-center justify-center"
               style={{ background: 'rgba(26,58,92,0.6)', border: '1px solid rgba(255,255,255,0.1)' }}>
               <Icon name="ChartBarIcon" size={24} className="text-white" />
             </div>
             <div>
-              <span className="text-xs font-bold uppercase tracking-widest text-accent/70">Reporting</span>
+              <span className="text-sm font-bold uppercase tracking-widest text-accent">Reporting</span>
               <h3 className="text-xl font-bold text-white mt-0.5">Executive Reporting</h3>
             </div>
             <p className="text-white/55 text-sm leading-relaxed flex-1">

@@ -3,11 +3,7 @@
 import React, { useEffect, useRef } from 'react';
 import Icon from '@/components/ui/AppIcon';
 
-const heroStats = [
-  { value: '10K+', label: 'Sites Managed' },
-  { value: '70%', label: 'Fewer Missed Deadlines' },
-  { value: '90%', label: 'Document Visibility' },
-];
+
 
 export default function HeroSection() {
   const headlineRef = useRef<HTMLDivElement>(null);
@@ -85,15 +81,7 @@ export default function HeroSection() {
           </a>
         </div>
 
-        {/* Stats row */}
-        <div className="grid grid-cols-3 gap-6 max-w-xl border-t border-white/10 pt-10">
-          {heroStats?.map((stat) => (
-            <div key={stat?.label} className="flex flex-col gap-1">
-              <span className="text-2xl md:text-3xl font-black text-white">{stat?.value}</span>
-              <span className="text-xs font-semibold uppercase tracking-wider text-white/40">{stat?.label}</span>
-            </div>
-          ))}
-        </div>
+
       </div>
       {/* Scroll indicator */}
       <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce hidden md:flex flex-col items-center gap-1 opacity-40">

@@ -33,10 +33,10 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className={manrope.variable}>
-      <body className={manrope.className}>
+    <html lang="en" className={manrope.variable} suppressHydrationWarning>
+      <body className={manrope.className} suppressHydrationWarning>
         {children}
-</body>
+      </body>
     </html>
   );
 }
